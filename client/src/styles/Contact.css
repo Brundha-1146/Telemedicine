@@ -1,0 +1,46 @@
+.contact-page{
+    background:#f4f1ec;
+    min-height:100vh;
+    padding-bottom:50px;
+}
+
+.contact-header{
+    background:#fd9494;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+.contact-container{
+    width:60%;
+    margin:40px auto;
+    background:white;
+    padding:40px;
+    border-radius:15px;
+}
+
+.contact-content{
+    display:flex;
+    justify-content:space-between;
+    gap:50px;
+    flex-wrap:wrap;
+}
+
+.contact-form{
+    flex:1;
+    display:flex;
+    flex-direction:column;
+}
+
+.contact-form input,
+.contact-form textarea{
+    padding:12px;
+    margin-bottom:20px;
+}
+
+.contact-form button{
+    background:#f0ad2c;
+    padding:14px;
+    border:none;
+    border-radius:25px;
+}
